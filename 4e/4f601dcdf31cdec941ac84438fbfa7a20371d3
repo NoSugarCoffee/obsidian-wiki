@@ -1,0 +1,29 @@
+docs/agents.md
+  s_f70d65d07d1745::t_69738b0d5cefc0 27,140-142
+obsidian_wiki/cli.py
+  s_f70d65d07d1745::t_41e2cd9c6134ba 3731,3735-3744,3782,4516,4518-4519
+obsidian_wiki/hooks.py
+  s_f70d65d07d1745::t_3fab97b6765650 1,19,301-338
+tests/test_pi_hooks.py
+  s_f70d65d07d1745::t_25891eb9a690ee 1-82
+tests/pi_recap.mjs
+  s_f70d65d07d1745::t_2d0b987e98b4ac 1-44
+docs/cli.md
+  s_f70d65d07d1745::t_25b0ced3f59533 60,76-89,92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "4e4f601dcdf31cdec941ac84438fbfa7a20371d3",
+  "prompts": {},
+  "sessions": {
+    "s_f70d65d07d1745": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c1dd-65af-7ce0-b6d4-0046e2c7e33a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "NoSugarCoffee <25247325+NoSugarCoffee@users.noreply.github.com>"
+    }
+  }
+}
